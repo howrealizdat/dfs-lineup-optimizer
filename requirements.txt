@@ -1,0 +1,7 @@
+pandas
+numpy
+ortools
+requests
+beautifulsoup4
+python-dotenv
+anthropic
